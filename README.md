@@ -5,6 +5,12 @@
 **Implementation:** Single-screen 2D HTML5 Canvas & JavaScript  
 **Core Mechanic:** Spin star-wheel masks over beacon-prism planisphere assemblies to reveal constellations and open sky portals.
 
+## How to Play
+1. Open `index.html` in any modern web browser.
+2. Move your explorer over star nodes (`+` and `-`) to align them.
+3. Spin the star-wheel mask using `Q`/`E` or by clicking the canvas.
+4. Dodge sweeping sea-fog refraction bands!
+
 ## Controls
 - **WASD / Arrow Keys**: Move
 - **Q / E or Click**: Spin star-wheel mask
