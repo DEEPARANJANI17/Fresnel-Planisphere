@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1074: Fresnel Planisphere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="hud-bar">
+      <div class="hud-title">
+        <span class="badge">G1074</span>
+        <h1>Fresnel Planisphere</h1>
+        <span class="badge-diff">Medium</span>
+      </div>
+      <div class="hud-stats">
+        <div class="stat"><span class="label">Level:</span> <span id="hud-level">1 / 6</span></div>
+        <div class="stat"><span class="label">Stars:</span> <span id="hud-stars">0 / 0</span></div>
+        <div class="stat"><span class="label">Time:</span> <span id="hud-time">--</span></div>
+        <div class="stat"><span class="label">Lives:</span> <span id="hud-lives">3</span></div>
+        <div class="stat"><span class="label">Score:</span> <span id="hud-score">0</span></div>
+      </div>
+      <button id="btn-restart" class="btn-restart" title="Restart Level">Restart</button>
+    </header>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="800" height="520" aria-label="Fresnel Planisphere 2D Game Canvas"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <h2 id="overlay-title">Fresnel Planisphere</h2>
+          <p id="overlay-subtitle">Spin the star-wheel mask to reveal constellations and open sky portals!</p>
+          <p id="overlay-instructions" class="instructions">
+            Move with <strong>WASD / Arrow Keys</strong>.<br />
+            Press <strong>Q / E</strong> (or <strong>Click</strong>) to spin the star-wheel.<br />
+            Pair <strong>+ and -</strong> polarity blocks on nodes to open the sky portal.<br />
+            Avoid sweeping <strong>sea-fog bands</strong>!
+          </p>
+          <button id="btn-action" class="btn-primary" title="Start or Continue">Start Game</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="controls-hint">
+      <span>Move: <strong>WASD / Arrows</strong></span>
+      <span>•</span>
+      <span>Spin: <strong>Q / E</strong> or <strong>Click</strong></span>
+      <span>•</span>
+      <span>Pause: <strong>P</strong></span>
+      <span>•</span>
+      <span>Restart: <strong>R</strong></span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
