@@ -365,6 +365,18 @@ function drawFogBands() {
 }
 
 function drawNodes() {
+  const aligned = nodes.filter((n) => n.aligned);
+  if (aligned.length > 1) {
+    ctx.strokeStyle = "rgba(56, 189, 248, 0.5)";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(aligned[0].x, aligned[0].y);
+    for (let i = 1; i < aligned.length; i++) {
+      ctx.lineTo(aligned[i].x, aligned[i].y);
+    }
+    ctx.stroke();
+  }
+
   for (const n of nodes) {
     ctx.beginPath();
     ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
