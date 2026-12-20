@@ -354,6 +354,16 @@ function drawPlanisphere() {
   drawPlanisphere();
 }
 
+function drawFogBands() {
+  for (const f of fogBands) {
+    ctx.fillStyle = "rgba(148, 163, 184, 0.35)";
+    ctx.fillRect(f.x, f.y, f.w, f.h);
+    ctx.strokeStyle = "#cbd5e1";
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(f.x, f.y, f.w, f.h);
+  }
+}
+
 function draw() {
   // Night sky background
   ctx.fillStyle = "#060d18";
