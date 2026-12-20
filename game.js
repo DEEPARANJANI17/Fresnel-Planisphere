@@ -350,6 +350,11 @@ function updateHUD() {
   hudScore.textContent = `${score}`;
 }
 
+function drawBackground() {
+  ctx.fillStyle = "#060d18";
+  ctx.fillRect(0, 0, W, H);
+}
+
 function drawPlanisphere() {
   drawPlanisphere();
 }
