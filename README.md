@@ -25,3 +25,8 @@
 4. **Level 4: Prism Reef** — 5 star nodes and fast fog bands.
 5. **Level 5: Stormy Lighthouse** — 5 nodes and 3 sea-fog bands.
 6. **Level 6: Grand Planisphere** — Final stage with 6 star nodes and 3 fast fog bands.
+
+## Features
+- 6 progressive coastal lighthouse levels
+- Spin-driven planisphere mask (`Q`/`E` or mouse click)
+- High score saved locally via `localStorage`
