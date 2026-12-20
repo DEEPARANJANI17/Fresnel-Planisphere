@@ -353,6 +353,9 @@ function updateHUD() {
 function drawBackground() {
   ctx.fillStyle = "#060d18";
   ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = "#1e3a5f";
+  ctx.lineWidth = 8;
+  ctx.strokeRect(4, 4, W - 8, H - 8);
 }
 
 function drawPlanisphere() {
