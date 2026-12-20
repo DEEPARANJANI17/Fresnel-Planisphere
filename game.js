@@ -351,29 +351,7 @@ function updateHUD() {
 }
 
 function drawPlanisphere() {
-  // Planisphere rings
-  ctx.strokeStyle = "#132947";
-  ctx.lineWidth = 2;
-  for (const r of [90, 160, 230]) {
-    ctx.beginPath();
-    ctx.arc(W / 2, H / 2, r, 0, Math.PI * 2);
-    ctx.stroke();
-  }
-
-  // Spinning star-wheel spokes
-  ctx.save();
-  ctx.translate(W / 2, H / 2);
-  ctx.rotate(wheelAngle);
-  ctx.strokeStyle = "rgba(56, 189, 248, 0.2)";
-  ctx.lineWidth = 2;
-  for (let i = 0; i < 6; i++) {
-    const a = (i * Math.PI) / 3;
-    ctx.beginPath();
-    ctx.moveTo(0, 0);
-    ctx.lineTo(Math.cos(a) * 240, Math.sin(a) * 240);
-    ctx.stroke();
-  }
-  ctx.restore();
+  drawPlanisphere();
 }
 
 function draw() {
@@ -381,29 +359,7 @@ function draw() {
   ctx.fillStyle = "#060d18";
   ctx.fillRect(0, 0, W, H);
 
-  // Planisphere rings
-  ctx.strokeStyle = "#132947";
-  ctx.lineWidth = 2;
-  for (const r of [90, 160, 230]) {
-    ctx.beginPath();
-    ctx.arc(W / 2, H / 2, r, 0, Math.PI * 2);
-    ctx.stroke();
-  }
-
-  // Spinning star-wheel spokes
-  ctx.save();
-  ctx.translate(W / 2, H / 2);
-  ctx.rotate(wheelAngle);
-  ctx.strokeStyle = "rgba(56, 189, 248, 0.2)";
-  ctx.lineWidth = 2;
-  for (let i = 0; i < 6; i++) {
-    const a = (i * Math.PI) / 3;
-    ctx.beginPath();
-    ctx.moveTo(0, 0);
-    ctx.lineTo(Math.cos(a) * 240, Math.sin(a) * 240);
-    ctx.stroke();
-  }
-  ctx.restore();
+  drawPlanisphere();
 
   // Sea-fog bands
   for (const f of fogBands) {
