@@ -396,6 +396,14 @@ function drawPlayer() {
   }
 }
 
+function drawLevelBanner() {
+  ctx.fillStyle = "rgba(6, 13, 24, 0.75)";
+  ctx.fillRect(14, 14, 270, 28);
+  ctx.fillStyle = "#7dd3fc";
+  ctx.font = "bold 13px system-ui, sans-serif";
+  ctx.fillText(LEVELS[currentLevelIndex].name, 22, 33);
+}
+
 function draw() {
   // Night sky background
   ctx.fillStyle = "#060d18";
