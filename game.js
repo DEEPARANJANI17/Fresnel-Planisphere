@@ -422,9 +422,7 @@ function drawLevelBanner() {
 }
 
 function draw() {
-  // Night sky background
-  ctx.fillStyle = "#060d18";
-  ctx.fillRect(0, 0, W, H);
+  drawBackground();
 
   drawPlanisphere();
 
