@@ -32,4 +32,4 @@
 - High score saved locally via `localStorage`
 
 ## Status
-Active development — 6 playable levels ready.
+Complete (v1.0.0) — 6 playable levels ready in any modern browser.
