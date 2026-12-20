@@ -364,6 +364,26 @@ function drawFogBands() {
   }
 }
 
+function drawNodes() {
+  for (const n of nodes) {
+    ctx.beginPath();
+    ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+    ctx.fillStyle = n.aligned ? "#38bdf8" : "#1e293b";
+    ctx.fill();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = n.aligned ? "#bae6fd" : "#64748b";
+    ctx.stroke();
+
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "bold 16px system-ui, sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(n.polarity, n.x, n.y);
+  }
+  ctx.textAlign = "left";
+  ctx.textBaseline = "alphabetic";
+}
+
 function draw() {
   // Night sky background
   ctx.fillStyle = "#060d18";
