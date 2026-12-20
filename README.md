@@ -30,3 +30,6 @@
 - 6 progressive coastal lighthouse levels
 - Spin-driven planisphere mask (`Q`/`E` or mouse click)
 - High score saved locally via `localStorage`
+
+## Status
+Active development — 6 playable levels ready.
