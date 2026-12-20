@@ -33,3 +33,6 @@
 
 ## Status
 Complete (v1.0.0) — 6 playable levels ready in any modern browser.
+
+## License
+MIT
