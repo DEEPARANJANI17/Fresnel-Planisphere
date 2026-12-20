@@ -410,15 +410,7 @@ function draw() {
   drawNodes();
 
   // Player
-  if (invulnTimer <= 0 || Math.floor(invulnTimer * 10) % 2 === 0) {
-    ctx.beginPath();
-    ctx.arc(player.x, player.y, player.r, 0, Math.PI * 2);
-    ctx.fillStyle = "#fde047";
-    ctx.fill();
-    ctx.lineWidth = 3;
-    ctx.strokeStyle = "#fef9c3";
-    ctx.stroke();
-  }
+  drawPlayer();
 
   // Level banner
   ctx.fillStyle = "rgba(6, 13, 24, 0.75)";
