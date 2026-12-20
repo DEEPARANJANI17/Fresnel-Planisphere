@@ -431,6 +431,14 @@ function loop(now) {
   update(dt);
   draw();
   requestAnimationFrame(loop);
+
+if (bestScore > 0) {
+  overlaySubtitle.textContent = `Spin the star-wheel mask to reveal constellations and open sky portals! (Best: ${bestScore})`;
+}
 }
 
 requestAnimationFrame(loop);
+
+if (bestScore > 0) {
+  overlaySubtitle.textContent = `Spin the star-wheel mask to reveal constellations and open sky portals! (Best: ${bestScore})`;
+}
